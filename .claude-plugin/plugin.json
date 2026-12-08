@@ -3,5 +3,6 @@
   "version": "0.1.0",
   "description": "A band above the prompt with the context fill, the rate-limit windows and their reset countdowns, the running agents, and the repository's git branch or jj working copy",
   "author": { "name": "tmarkovski" },
+  "license": "MIT",
   "types": "./types/index.d.ts"
 }
