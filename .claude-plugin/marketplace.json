@@ -1,0 +1,6 @@
+{
+  "name": "usage-line",
+  "owner": { "name": "tmarkovski" },
+  "description": "The usage-line mod for Claude Code: context fill, rate limits, running agents, and the git branch or jj working copy above the prompt",
+  "plugins": [{ "name": "usage-line", "source": "./" }]
+}
